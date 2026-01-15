@@ -1,0 +1,11 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_market"
+        android:title="Market"
+        android:icon="@android:drawable/ic_menu_search" />
+
+    <item
+        android:id="@+id/menu_portfolio"
+        android:title="Portfolio"
+        android:icon="@android:drawable/ic_menu_agenda" />
+</menu>
